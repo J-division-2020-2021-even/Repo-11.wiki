@@ -28,9 +28,9 @@ Design a machine which is affordable, user friendly, portable and should have se
 
 
 **Identify the constraints**:
-1 Light weight about 100-200g
-2 cost should not exceed 2000rs
-3 Ink container size is 100-200ml
-4 draws 1 pattern at a time.
+1. Light weight about 100-200g
+1. cost should not exceed 2000rs
+1. Ink container size is 100-200ml
+1. draws 1 pattern at a time.
 
 
