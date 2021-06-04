@@ -33,4 +33,19 @@ Design a machine which is affordable, user friendly, portable and should have se
 1. Ink container size is 100-200ml
 1. draws 1 pattern at a time.
 
-
+ **Identify the objectives**
+1. compact in size
+2. Cubic in shape
+3. strong and durable
+4. A4 size paper
+5. must be fast and accurate
+ 
+**Identify the functions**
+1. Draw the pattern and shapes 
+2. Altering system
+3. Automatic
+4. Through the mobile app
+5. Draws the shape we upload through apps
+6. operates manually
+7. yes it works based on electricity
+8. changes color manually
