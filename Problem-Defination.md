@@ -1,4 +1,23 @@
 ## Problem Defination:
 Need statement: Pattern Drawing bot.
 
-|
+|Sl no.|Questions|Answers|O.F.C's|
+|------|---------|-------|-------|
+|01|What must be size of the Bot|It must be compact in size|O|
+|02|What is the maximum weight of the machine?is it easily carryable|It must be lightweight around 100-200g|C|
+|03|What is the budget of this project?|2000 rupees|C|
+|04|What is the maximum working hours of the machine?|2-3 hours|C|
+|05|Shape of the bot?|cubic|O|
+|06|What is the function of the machine|Draws the pattern and the shapes|F|
+|07|What is the sign after the complitions of the process|Alerting system|F|
+|08|What must be the size of the ink container|100-200ml|C|
+|09|Which type f the machine it is?|Automatic|F|
+|10|How much patterns will it draw at a time|1|C|
+|11|How could machine is to be?|Strong and durable|O|
+|12|How to controle the robot?|Mobile app|F|
+|13|What type of shape it can draw|The shape we upload through app|F|
+|14|What is the size of the paper to be placed|A4 size|O|
+|15|What are the extra features you want in robot?|It must be fast and accurate|O|
+|16|How to change the colour of ink|Manually|F|
+|17|Will machine work based on the eletricity?|Yes|F|
+|18|How to switch ON or OFF?|Manually and also through app|F|
