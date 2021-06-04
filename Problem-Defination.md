@@ -21,3 +21,16 @@ Need statement: Pattern Drawing bot.
 |16|How to change the colour of ink|Manually|F|
 |17|Will machine work based on the eletricity?|Yes|F|
 |18|How to switch ON or OFF?|Manually and also through app|F|
+
+
+## # **1.1 Identify the clients objectives:**
+Design a machine which is affordable, user friendly, portable and should have security features.
+
+
+**Identify the constraints**:
+1 Light weight about 100-200g
+2 cost should not exceed 2000rs
+3 Ink container size is 100-200ml
+4 draws 1 pattern at a time.
+
+
