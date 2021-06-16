@@ -29,3 +29,5 @@
 |4|Switching ON/OFF the bot| Mobile app|IR remote| Mechanical switch|-|
 |5|Setting the pattern| Scanner| Through USP drive| Mobile app|-|
 |6|task complete indication| Buzzer| LCD screen display| LED bulb| Sensor beep|
+
+
