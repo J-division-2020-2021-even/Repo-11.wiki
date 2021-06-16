@@ -31,5 +31,7 @@
 |6|task complete indication| Buzzer| LCD screen display| LED bulb| Sensor beep|
 
 ## Cocepts Generated
-Concept one;
-![WhatsApp Image 2021-06-16 at 12 27 22 PM](https://user-images.githubusercontent.com/83583944/122172609-8cf5b680-ce9e-11eb-9e25-236c07a5e212.jpeg)
+* Concept one:
+* ![WhatsApp Image 2021-06-16 at 12 27 22 PM](https://user-images.githubusercontent.com/83583944/122172609-8cf5b680-ce9e-11eb-9e25-236c07a5e212.jpeg)
+* Concept Two:
+* ![WhatsApp Image 2021-06-16 at 12 31 12 PM](https://user-images.githubusercontent.com/83583944/122172947-e362f500-ce9e-11eb-8f6a-76ced76e6645.jpeg)
