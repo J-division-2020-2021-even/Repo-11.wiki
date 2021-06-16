@@ -30,4 +30,5 @@
 |5|Setting the pattern| Scanner| Through USP drive| Mobile app|-|
 |6|task complete indication| Buzzer| LCD screen display| LED bulb| Sensor beep|
 
+## Cocepts Generated
 
