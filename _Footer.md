@@ -18,7 +18,7 @@
 
 # Morphological chart:
 |  SL.NO  |         Sub functions                |      Means 1         |        means 2       |         means 3            |        means 4           |
-|---------|--------------------------------------|----------------------|-----------------------|----------------------------|-------------------------|
+|---------|--------------------------------------|----------------------|----------------------|----------------------------|--------------------------|
 |1|Holding the pen| mechanical arm| edge clamping| Gripper | Robotic Clamp|
 |2|Sensing the presence of the paper| IR sensor| Proximity sensor| Capacity sensor| Particle sensor|
 |3|Changing the color of ink| UV light| leuco dyes| Mechanical switch|-|
