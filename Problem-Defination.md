@@ -26,6 +26,9 @@ Need statement: Pattern Drawing bot.
 ## # **1.1 Identify the clients objectives:**
 Design a machine which is affordable, user friendly, portable and should have security features.
 
+## **Problem Definition Version 1.1**
+**Build a light weight automatic pattern drawing bot which can be operated connecting to electric supply. It should draw patterns on the papers and should be portable and it should be automatically completed when the switch is ON and when the input has been programmed. It should be cuboidal and should cost less than Rs.4000., and within the dimension 1.5ft1ft1.5ft. Diameter of the pen holder be in 3cm-6cm. Drawings are not more than the A4-sized paper**
+
 
 **Identify the constraints**:
 1. Light weight about 100-200g
@@ -33,7 +36,8 @@ Design a machine which is affordable, user friendly, portable and should have se
 1. Ink container size is 100-200ml
 1. draws 1 pattern at a time.
 
-**Problem Definition Version 1.2:**
+## **Problem Definition Version 1.2:**
+
 **To design a simple semi-automatic 2-D bot which works on electric power. It should be light weight and must be able to draw one pattern at a time on fabrics, paper or ceramics.**
 
  **Identify the objectives**
