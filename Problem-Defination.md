@@ -33,6 +33,9 @@ Design a machine which is affordable, user friendly, portable and should have se
 1. Ink container size is 100-200ml
 1. draws 1 pattern at a time.
 
+**Problem Definition Version 1.2:**
+**To design a simple semi-automatic 2-D bot which works on electric power. It should be light weight and must be able to draw one pattern at a time on fabrics, paper or ceramics.**
+
  **Identify the objectives**
 1. compact in size
 2. Cubic in shape
