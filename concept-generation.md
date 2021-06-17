@@ -23,7 +23,8 @@
 # Morphological chart:
 |  SL.NO  |         Sub functions                |      Means 1         |        means 2       |         means 3            |        means 4           |
 |---------|--------------------------------------|----------------------|----------------------|----------------------------|--------------------------|
-|1|Holding the pen| mechanical arm | edge clamping           | Gripper![image](https://user-images.githubusercontent.com/83596675/122443665-6e3a1180-cfbd-11eb-803a-881416c30331.png)
+|1|Holding the pen| mechanical arm![image](https://user-images.githubusercontent.com/83596675/122442303-0fc06380-cfbc-11eb-8b7c-44410fb97ea6.png)
+ | edge clamping           | Gripper![image](https://user-images.githubusercontent.com/83596675/122443665-6e3a1180-cfbd-11eb-803a-881416c30331.png)
  | Robotic Clamp|
 |2|Sensing the presence of the paper| IR sensor| Proximity sensor| Capacity sensor| Particle sensor|
 |3|Changing the color of ink| UV light| leuco dyes| Mechanical switch|-|
