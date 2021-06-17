@@ -23,7 +23,7 @@
 # Morphological chart:
 |  SL.NO  |         Sub functions                |      Means 1         |        means 2       |         means 3            |        means 4           |
 |---------|--------------------------------------|----------------------|----------------------|----------------------------|--------------------------|
-|1|Holding the pen| mechanical arm![image](https://user-images.githubusercontent.com/83596675/122442303-0fc06380-cfbc-11eb-8b7c-44410fb97ea6.png)| edge clamping![image](https://user-images.githubusercontent.com/83596675/122444521-4303f200-cfbe-11eb-8701-afb6f2f5ef92.png)| Gripper| Robotic Clamp|
+|1|Holding the pen| mechanical arm![image](https://user-images.githubusercontent.com/83596675/122442303-0fc06380-cfbc-11eb-8b7c-44410fb97ea6.png)| edge clamping![image](https://user-images.githubusercontent.com/83596675/122444521-4303f200-cfbe-11eb-8701-afb6f2f5ef92.png)| Gripper| Robotic Clamp ![image](https://user-images.githubusercontent.com/83596675/122445463-3633ce00-cfbf-11eb-851e-57ca53ea29b1.png)|
 |2|Sensing the presence of the paper| IR sensor| Proximity sensor| Capacity sensor| Particle sensor|
 |3|Changing the color of ink| UV light| leuco dyes| Mechanical switch|-|
 |4|Switching ON/OFF the bot| Mobile app|IR remote| Mechanical switch|-|
