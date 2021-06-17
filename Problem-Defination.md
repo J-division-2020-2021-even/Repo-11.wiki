@@ -46,6 +46,9 @@ Design a machine which is affordable, user friendly, portable and should have se
 3. strong and durable
 4. A4 size paper
 5. must be fast and accurate
+
+## PROBLEM DEFINITION 1.3:
+**Design a Pattern Drawing Bot capable of drawing patterns based on input given by the user. It should alert after the process is completed. The Bot should be able to pause if the user wishes to change the pen and resume once instructed**
  
 **Identify the functions**
 1. Draw the pattern and shapes 
