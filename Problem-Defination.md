@@ -49,6 +49,8 @@ Design a machine which is affordable, user friendly, portable and should have se
 
 ## PROBLEM DEFINITION 1.3:
 **Design a Pattern Drawing Bot capable of drawing patterns based on input given by the user. It should alert after the process is completed. The Bot should be able to pause if the user wishes to change the pen and resume once instructed**
+
+**To design a simple semi-automatic 2-D bot which works on electric power. It should be light weight and must be able to draw one pattern at a time on fabrics, paper or ceramics. The cost of the bot should lie within 4k and the dimensions must not exceed 1.51.51.5 ft. The pattern must be completed within 3 minutes and the capacity of the ink cartridge must be anywhere near 1l. The bot must have the alarm feature and should be multi-coloured. Mobile app should preferably be used to run the bot and display must be equipped if it cuts in the budget.**
  
 **Identify the functions**
 1. Draw the pattern and shapes 
