@@ -48,4 +48,11 @@ a pen and draw a various types of patterns this simple
 IR SENSOR:
 
 
+![](https://user-images.githubusercontent.com/84375127/122556083-b78b6f00-d058-11eb-9554-82a434947f74.png)
+
+
+IR sensors are basically electronic device which are used to sense the
+ change that occur in their surroundings and it used in the
+ sensing the presence of the paper in the drawing bot.There is a emitter 
+and detector the emitter emits the ir rays and detector detects it 
 
