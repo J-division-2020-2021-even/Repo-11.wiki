@@ -40,7 +40,9 @@ MECHANICAL ARM:
 
 ![](https://user-images.githubusercontent.com/84375127/122553585-82c9e880-d055-11eb-9d44-5d093d29759d.png)
 
-Mechanical arm is a machine that mimics the action of human arm and that is used in pattern drawing bot for holding 
-a pen and draw a various types of patterns this simple object is being used millions of times daily 
+Mechanical arm is a machine that mimics the action of human arm and
+ that is used in pattern drawing bot for holding 
+a pen and draw a various types of patterns this simple
+ object is being used millions of times daily 
 
 
