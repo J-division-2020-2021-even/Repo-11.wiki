@@ -56,8 +56,19 @@ IR sensors are basically electronic device which are used to sense the
 and detector the emitter emits the ir rays and detector detects it 
 
 :-MECHANICAL SWITCH:
-image form github  issues:
+
+
 ![](https://user-images.githubusercontent.com/84375127/122557894-020deb00-d05b-11eb-9798-fd87f7449904.png)
 
+
+Mechanical switch are the mechanisms underneath each key.The determine activation of a 
+keystroke and it is used for changing the colour of ink of user needs 
+mechanical switches components are 
+.The keycap
+.The stem
+.The upper housing
+.The coil spring
+.The base housing
+.The crosspoint contact
 
 
