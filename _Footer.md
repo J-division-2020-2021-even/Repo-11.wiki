@@ -1,9 +1,8 @@
-NEED STATEMENT: Pattern Drawing Bot
+:-NEED STATEMENT: Pattern Drawing Bot
 
 INTRODUCTION:
 
 . A pattern drawing bot is a machine use to draw the various type of pattern according to the user need
-
 
 . In a way complex pattern can be made using these bots 
 
@@ -20,7 +19,7 @@ image from github issue
 ![Screenshot (6)](https://user-images.githubusercontent.com/84375127/122527701-3375bf00-d039-11eb-9697-a4edd69bb8fe.png)
 
 
-ADVANTAGES OF PATTERN DRAWING BOT:
+:-ADVANTAGES OF PATTERN DRAWING BOT:
 
 .Time saved
 
@@ -33,9 +32,9 @@ ADVANTAGES OF PATTERN DRAWING BOT:
 .Draws the pattern of desired shape
 
 
-COMPONENTS USED FOR PATTERN DRAWING BOT:
+:-COMPONENTS USED FOR PATTERN DRAWING BOT:
 
-MECHANICAL ARM:
+👎 MECHANICAL ARM:
 
 
 ![](https://user-images.githubusercontent.com/84375127/122553585-82c9e880-d055-11eb-9d44-5d093d29759d.png)
@@ -45,7 +44,7 @@ Mechanical arm is a machine that mimics the action of human arm and
 a pen and draw a various types of patterns this simple
  object is being used millions of times daily 
 
-IR SENSOR:
+:-IR SENSOR:
 
 
 ![](https://user-images.githubusercontent.com/84375127/122556083-b78b6f00-d058-11eb-9554-82a434947f74.png)
@@ -55,4 +54,9 @@ IR sensors are basically electronic device which are used to sense the
  change that occur in their surroundings and it used in the
  sensing the presence of the paper in the drawing bot.There is a emitter 
 and detector the emitter emits the ir rays and detector detects it 
+
+:-MECHANICAL SWITCH:
+
+
+
 
