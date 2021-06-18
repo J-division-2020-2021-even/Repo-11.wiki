@@ -110,5 +110,13 @@ The buzzer is a sounding device that can convert audio signals into sound signal
 |sr no|     name of the machine    |         references                          |
 |------|----------------------------|---------------------------------------------|
 |1| Drawing Robot for Arduino |https://www.instructables.com |
+|2|Mini Drawing Bot - Live Android App|https://www.instructables.com |
 
+
+**some other references**
+
+1. https://www.thingiverse.com/thing:2058866
+2. https://www.thingiverse.com/thing:2424284
+3. https://github.com/robottini/grbl-servo
+4. https://youtu.be/vTD7USqdXJI
 
