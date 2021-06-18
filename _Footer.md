@@ -56,7 +56,8 @@ IR sensors are basically electronic device which are used to sense the
 and detector the emitter emits the ir rays and detector detects it 
 
 :-MECHANICAL SWITCH:
-
+image form github  issues:
+![](https://user-images.githubusercontent.com/84375127/122557894-020deb00-d05b-11eb-9798-fd87f7449904.png)
 
 
 
