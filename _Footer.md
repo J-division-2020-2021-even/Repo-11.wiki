@@ -106,8 +106,9 @@ The buzzer consists of an outside case with two pins to attach it to power and g
 
 The buzzer is a sounding device that can convert audio signals into sound signals. It is usually powered by DC voltage. It is widely used in alarms, computers, printers and other electronic products as sound devices.
 
-
-
-
+## References
+|sr no|     name of the machine    |         references                          |
+|------|----------------------------|---------------------------------------------|
+|1| Drawing Robot for Arduino |https://www.instructables.com |
 
 
