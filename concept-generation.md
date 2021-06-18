@@ -16,7 +16,7 @@
 
 
 ## Function Tree of Pattern Drawing Bot
-![Slide1](https://user-images.githubusercontent.com/83583944/122167139-27063080-ce98-11eb-804e-95e66cae4145.JPG)
+
 
 # Activity:  
 
