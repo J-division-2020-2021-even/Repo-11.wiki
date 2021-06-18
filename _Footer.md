@@ -78,8 +78,17 @@ mechanical switches components are
 .The crosspoint contact
 
 :-Arduino:
-image from github issues:
+
+
 ![](https://user-images.githubusercontent.com/84375127/122560277-0f78a480-d05e-11eb-988b-377c8563f9d5.png)
+
+Arduino board are able to read inputs-light on a sensor a finger on a 
+button and it is an a open source electronic platform based on easy to
+ use it is a microcontroller which can be programmer for performing a desired task
+
+:-BUZZER:
+
+
 
 
 
