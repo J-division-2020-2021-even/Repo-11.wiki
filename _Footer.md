@@ -24,6 +24,8 @@
 
 Block Diagram Explanation:-
 
+![image](https://user-images.githubusercontent.com/83596675/122590420-267bbe80-d07f-11eb-894c-8fc6e0d0f185.png)
+
 
  1. The sensor converts images or sounds or other physical input into signal data.
 
