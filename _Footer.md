@@ -66,3 +66,18 @@ Arduino is an open-source electronics platform based on easy-to-use hardware and
 
 
 ## Mechanical switch:
+
+
+![image](https://user-images.githubusercontent.com/83596675/122586895-d3a00800-d07a-11eb-8997-dbf98727de03.png)
+
+Mechanical switches can be divided into two basic types. Mechanical switches can be divided into two basic types. The first, commercial and appliance switches, are used in fairly clean environments such as offices or homes. They are not sealed and are generally used for light, low-current applications.
+
+**Uses:**
+
+
+**What are mechanical switches and why are they important?**
+
+ Underneath each key of a mechanical keyboard is a mechanism called a switch that registers the keystroke. These switches have a variety of response, noise, and travel times, which make them attractive to gamers, coders and/or typists.
+
+## Buzzer:
+
