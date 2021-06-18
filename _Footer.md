@@ -36,3 +36,6 @@ ADVANTAGES OF PATTERN DRAWING BOT:
 COMPONENTS USED FOR PATTERN DRAWING BOT:
 
 MECHANICAL ARM:
+image from github issues:
+
+![](https://user-images.githubusercontent.com/84375127/122553585-82c9e880-d055-11eb-9d44-5d093d29759d.png)
