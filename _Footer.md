@@ -81,3 +81,17 @@ Mechanical switches can be divided into two basic types. Mechanical switches can
 
 ## Buzzer:
 
+
+![image](https://user-images.githubusercontent.com/83596675/122587494-81abb200-d07b-11eb-9d27-0410a2ff12d2.png)
+
+The buzzer consists of an outside case with two pins to attach it to power and ground. When current is applied to the buzzer it causes the ceramic disk to contract or expand. Changing the This then causes the surrounding disc to vibrate. That's the sound that you hear.
+
+**uses:**
+
+The buzzer is a sounding device that can convert audio signals into sound signals. It is usually powered by DC voltage. It is widely used in alarms, computers, printers and other electronic products as sound devices.
+
+
+
+
+
+
