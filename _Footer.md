@@ -19,7 +19,8 @@ INTRODUCTION:
 image from github issue
 ![Screenshot (6)](https://user-images.githubusercontent.com/84375127/122527701-3375bf00-d039-11eb-9697-a4edd69bb8fe.png)
 
-ADVANTAGE OF PATTERN DRAWING BOT:
+
+ADVANTAGES OF PATTERN DRAWING BOT:
 
 .Time saved
 
@@ -31,3 +32,7 @@ ADVANTAGE OF PATTERN DRAWING BOT:
 
 .Draws the pattern of desired shape
 
+
+COMPONENTS USED FOR PATTERN DRAWING BOT:
+
+MECHANICAL ARM:
