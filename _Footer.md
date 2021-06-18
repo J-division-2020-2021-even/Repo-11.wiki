@@ -78,8 +78,8 @@ mechanical switches components are
 .The crosspoint contact
 
 :-Arduino:
-
-
+image from github issues:
+![](https://user-images.githubusercontent.com/84375127/122560277-0f78a480-d05e-11eb-988b-377c8563f9d5.png)
 
 
 
