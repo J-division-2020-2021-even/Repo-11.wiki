@@ -88,6 +88,9 @@ button and it is an a open source electronic platform based on easy to
 
 :-BUZZER:
 
+image from github issues:
+
+![](https://user-images.githubusercontent.com/84375127/122561378-69c63500-d05f-11eb-84e9-d179c71ccfc4.png)
 
 
 
