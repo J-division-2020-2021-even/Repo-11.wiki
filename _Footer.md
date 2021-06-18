@@ -32,3 +32,22 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 **How it operates**
 
 A robotic controller rotates motors that are attached to each joint. Some of the larger arms, used to lift heavy payloads, are run by hydraulic and pneumatic means. The arm's job moves the end effector from place to place – picking up, putting down, taking off or welding a part or the entire work piece.
+
+
+## IR sensor
+
+![image](https://user-images.githubusercontent.com/83596675/122584812-6b502700-d078-11eb-9bc4-7d912ebf76d8.png)
+
+
+An infrared (IR) sensor is an electronic device that measures and detects infrared radiation in its surrounding environment.  IR is invisible to the human eye, as its wavelength is longer than that of visible light (though it is still on the same electromagnetic spectrum).
+
+**Uses:**
+
+Infrared sensors are used to sense characteristics in its surroundings by emitting and/or detecting infrared radiation and are capable of measuring the heat being emitted by an object and detecting motion.
+
+**operation:**
+
+Active infrared sensors both emit and detect infrared radiation. When an object comes close to the sensor, the infrared light from the LED reflects off of the object and is detected by the receiver. Active IR sensors act as proximity sensors, and they are commonly used in obstacle detection systems (such as in robots)
+
+## Aurdino
+
