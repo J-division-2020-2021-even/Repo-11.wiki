@@ -88,9 +88,13 @@ button and it is an a open source electronic platform based on easy to
 
 :-BUZZER:
 
-image from github issues:
 
 ![](https://user-images.githubusercontent.com/84375127/122561378-69c63500-d05f-11eb-84e9-d179c71ccfc4.png)
+
+
+A buzzer or beeper is an audio signalling devices which may be mechanical
+,electromechanicalthe buzzer and beeper include alarm device,timers and confirmation
+ of user input it is used for the indication of task complete 
 
 
 
