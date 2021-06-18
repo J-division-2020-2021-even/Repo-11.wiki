@@ -64,11 +64,22 @@ and detector the emitter emits the ir rays and detector detects it
 Mechanical switch are the mechanisms underneath each key.The determine activation of a 
 keystroke and it is used for changing the colour of ink of user needs 
 mechanical switches components are 
+
 .The keycap
+
 .The stem
+
 .The upper housing
+
 .The coil spring
+
 .The base housing
+
 .The crosspoint contact
+
+:-Arduino:
+
+
+
 
 
