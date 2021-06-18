@@ -21,6 +21,20 @@
 6. Writes calligraphy letters which attract people
 7. It's convenient to use
 
+
+Block Diagram Explanation:-
+
+
+ 1. The sensor converts images or sounds or other physical input into signal data.
+
+ 2. Segmentation is the part which enables segregating sensed object from the background noise.
+
+ 3.The feature extractor measures object properties and select those features that are important for classification.
+
+ 4.The classifier uses these features to assign the sensed object to a category.
+ 
+ 5. Finally, the post-processor can take account of other considerations such as the cost of the error to decide appropriate action.
+
 # _# Information of the components used_
  
 ## Robotic arm
