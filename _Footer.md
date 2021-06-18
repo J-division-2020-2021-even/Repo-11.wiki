@@ -45,4 +45,7 @@ Mechanical arm is a machine that mimics the action of human arm and
 a pen and draw a various types of patterns this simple
  object is being used millions of times daily 
 
+IR SENSOR:
+
+
 
