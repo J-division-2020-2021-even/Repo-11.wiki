@@ -37,7 +37,7 @@
 * Concept one:
 ![image](https://user-images.githubusercontent.com/83596675/122633436-4d290c00-d0f6-11eb-8b0f-afbaf1d4f5df.png)
 * Concept Two:
-* ![WhatsApp Image 2021-06-16 at 12 34 40 PM](https://user-images.githubusercontent.com/83583944/122173417-53717b00-ce9f-11eb-8520-e121dd4d56fe.jpeg)
+![image](https://user-images.githubusercontent.com/83596675/122633551-d2142580-d0f6-11eb-8733-e7357aad2ae6.png)
 * Concept three:
 * ![WhatsApp Image 2021-06-16 at 12 40 48 PM](https://user-images.githubusercontent.com/83583944/122174627-7f413080-cea0-11eb-9ad2-c24d49e53b3c.jpeg)
 * Concept Four:
