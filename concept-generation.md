@@ -35,7 +35,7 @@
 
 ## Cocepts Generated
 * Concept one:
-* ![WhatsApp Image 2021-06-16 at 12 27 22 PM](https://user-images.githubusercontent.com/83583944/122172609-8cf5b680-ce9e-11eb-9e25-236c07a5e212.jpeg)
+![image](https://user-images.githubusercontent.com/83596675/122633436-4d290c00-d0f6-11eb-8b0f-afbaf1d4f5df.png)
 * Concept Two:
 * ![WhatsApp Image 2021-06-16 at 12 34 40 PM](https://user-images.githubusercontent.com/83583944/122173417-53717b00-ce9f-11eb-8520-e121dd4d56fe.jpeg)
 * Concept three:
