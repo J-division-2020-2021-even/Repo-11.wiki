@@ -16,14 +16,17 @@
 
 
 ## Function Tree of Pattern Drawing Bot
+
 ![Presentation1 - PowerPoint 19-06-2021 00_56_20 (2)](https://user-images.githubusercontent.com/83583944/122608232-78314280-d099-11eb-9605-1d41d5d60d2c.png)
 
 ## FUNCTION CLUSTERING
+
 ![Presentation1 - PowerPoint 19-06-2021 11_05_36 (2)](https://user-images.githubusercontent.com/83583944/122632230-21565800-d0ef-11eb-9c51-420be0926d23.png)
 
 # Activity:  
 
 # Morphological chart:
+
 |  SL.NO  |         Sub functions                |      Means 1         |        means 2       |         means 3            |        means 4           |
 |---------|--------------------------------------|----------------------|----------------------|----------------------------|--------------------------|
 |1|Holding the pen| mechanical arm![image](https://user-images.githubusercontent.com/83596675/122442303-0fc06380-cfbc-11eb-8b7c-44410fb97ea6.png)| edge clamping![image](https://user-images.githubusercontent.com/83596675/122444521-4303f200-cfbe-11eb-8701-afb6f2f5ef92.png)| Gripper ![image](https://user-images.githubusercontent.com/83596675/122445685-67ac9980-cfbf-11eb-9c7a-0bef0e475227.png)| Robotic Clamp ![image](https://user-images.githubusercontent.com/83596675/122445463-3633ce00-cfbf-11eb-851e-57ca53ea29b1.png)|
@@ -34,11 +37,18 @@
 |6|task complete indication| Buzzer![image](https://user-images.githubusercontent.com/83596675/122449667-bf4d0400-cfc3-11eb-82ec-f11bf7624d30.png)| LCD screen display![image](https://user-images.githubusercontent.com/83596675/122450180-587c1a80-cfc4-11eb-813e-497e8df5fab7.png)| LED bulb![image](https://user-images.githubusercontent.com/83596675/122450206-616cec00-cfc4-11eb-8613-632f763f06b9.png)| Sensor beep![image](https://user-images.githubusercontent.com/83596675/122450247-6b8eea80-cfc4-11eb-858d-48869c7c07b4.png)|
 
 ## Cocepts Generated
-* Concept one:
+## * Concept one:
+
 ![image](https://user-images.githubusercontent.com/83596675/122633436-4d290c00-d0f6-11eb-8b0f-afbaf1d4f5df.png)
-* Concept Two:
+
+## * Concept Two:
+
 ![image](https://user-images.githubusercontent.com/83596675/122633551-d2142580-d0f6-11eb-8733-e7357aad2ae6.png)
-* Concept three:
+
+## * Concept three:
+
 * ![WhatsApp Image 2021-06-16 at 12 40 48 PM](https://user-images.githubusercontent.com/83583944/122174627-7f413080-cea0-11eb-9ad2-c24d49e53b3c.jpeg)
-* Concept Four:
-* ![WhatsApp Image 2021-06-16 at 12 48 00 PM](https://user-images.githubusercontent.com/83583944/122175506-5b321f00-cea1-11eb-9efe-08b6584d7542.jpeg)
+
+## concept 4:
+
+![image](https://user-images.githubusercontent.com/83596675/122634289-ec500280-d0fa-11eb-9155-1697f41ab441.png)
