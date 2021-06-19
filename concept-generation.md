@@ -47,7 +47,7 @@
 
 ## * Concept three:
 
-* ![WhatsApp Image 2021-06-16 at 12 40 48 PM](https://user-images.githubusercontent.com/83583944/122174627-7f413080-cea0-11eb-9ad2-c24d49e53b3c.jpeg)
+![image](https://user-images.githubusercontent.com/83596675/122634389-9def3380-d0fb-11eb-9850-3d9073d40626.png)
 
 ## concept 4:
 
